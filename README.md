@@ -4,7 +4,16 @@
 
 一部讲人类怎样造出计算机、又怎样造出 AI 的网页编年史，配有可以动手玩的可视化装置。
 
+[![把两排开关拨成 0111 和 0001，观察进位如何从最低位一直传到最高位。](./docs-preview/screen.jpg)](https://damocles1-study.github.io/computer-genesis/#fig-adder)
+
+*页面截图 · 把两排开关拨成 0111 和 0001，观察进位如何从最低位一直传到最高位。 点击图片进入页面。*
+
+<details>
+<summary>展开图解</summary>
+
 [![四位开关加法器的逐位进位](./docs-preview/guide.svg)](https://damocles1-study.github.io/computer-genesis/#fig-adder)
+
+</details>
 
 ## 加一，为什么四个灯都变了？
 
